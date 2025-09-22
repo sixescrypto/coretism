@@ -1,8 +1,8 @@
 // CORETISM Minimal Website JavaScript
 
 // === CONFIGURATION - EDIT THESE LINKS ===
-const GET_TISM_URL = 'https://pump.fun';  // Change this to your pump.fun link
-const TWITISIC_URL = 'https://x.com';     // Change this to your X.com link
+const GET_TISM_URL = 'https://pump.fun/coin/C8tymgdt5psc7zDVTB2vo5SPuGGV3ncauXZ8k6Bkpump';  // Change this to your pump.fun link
+const TWITISIC_URL = 'https://x.com/i/communities/1970228135867412969/';     // Change this to your X.com link
 // ========================================
 
 document.addEventListener('DOMContentLoaded', function() {
